@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <title>Redirecting...</title>
+    <script>
+      var target = "https://" + "cod" + ".part-of.my.id";
+      var path = window.location.pathname.startsWith("/") ? window.location.pathname : "/";
+      window.location.replace(target + path + window.location.search + window.location.hash);
+    </script>
+  </head>
+  <body>
+    <p>Redirecting...</p>
+  </body>
+</html>
